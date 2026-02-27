@@ -8,6 +8,7 @@ router.register(r'authors', views.AuthorViewSet)
 router.register(r'books', views.BookViewSet)
 router.register(r'members', views.MemberViewSet)
 router.register(r'loans', views.LoanViewSet)
+#  /api/loans/{loan_id}/extend_due_date/
 
 urlpatterns = [
     path('admin/', admin.site.urls),
